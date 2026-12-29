@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "smoothclient",
+  "version": "26.3",
+  "name": "Smooth Client by Claude",
+  "description": "Minimal, customizable fair-play HUD.",
+  "authors": ["Claude"],
+  "environment": "client",
+  "entrypoints": { "client": ["com.smoothclient.SmoothClient"] },
+  "depends": { "fabricloader": ">=0.19.5", "minecraft": "~26.3", "java": ">=25", "fabric-api": "*" }
+}
